@@ -8,5 +8,6 @@ This repository contains materials, demos, and slides from presentations I've gi
 - **2025 – Symposium**
 
 🏆 Ronald van der Plas — Sitecore MVP 
-Solution Architect @ \[Macaw](https://www.macaw.nl)
+Solution Architect @ [Macaw](https://www.macaw.nl)
+
 [contentinsights.dev](https://contentinsights.dev) | [LinkedIn](https://www.linkedin.com/in/rvdplas/)
